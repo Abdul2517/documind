@@ -1,0 +1,40 @@
+# ========================
+# Python / Backend
+# ========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Virtual environment
+backend/venv/
+backend/.venv/
+venv/
+.venv/
+
+# Environment variables (NEVER commit your API keys!)
+backend/.env
+.env
+
+# Uploaded files & vector database
+backend/uploads/
+backend/chroma_db/
+
+# ========================
+# Node / Frontend
+# ========================
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+.vite/
+
+# ========================
+# OS / Editor
+# ========================
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
